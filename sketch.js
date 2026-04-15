@@ -1,5 +1,5 @@
 function setup() {
-  createCanvas(220, 200);
+  createCanvas(windowWidth, windowHeight);
   //orange color in R, G, B
   background(255, 165, 0);
 }
